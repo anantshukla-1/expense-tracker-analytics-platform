@@ -72,7 +72,7 @@ PROJECT-Finance-Tracker-Analytics-Platform/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/anantshukla-1/finance-tracker-analytics-platform.git]
+git clone [https://github.com/anantshukla-1/expense-tracker-analytics-platform.git]
 ```
 
 ### 2. Backend Setup
