@@ -1,6 +1,6 @@
-# Finance Tracker & Analytics Platform
+# Expense Tracker & Analytics Platform
 
-A full-stack personal finance management web application built using the MERN stack (MongoDB, Express.js, React, Node.js). Users can track daily income and expenses, filter records by time frames, view category-wise financial summaries, and export transaction reports to Excel.
+A full-stack personal expense management web application built using the MERN stack (MongoDB, Express.js, React, Node.js). Users can track daily income and expenses, filter records by time frames, view category-wise financial summaries, and export transaction reports to Excel.
 
 ## Features
 
@@ -22,7 +22,7 @@ A full-stack personal finance management web application built using the MERN st
 ## Project Structure
 
 ```text
-PROJECT-Finance-Tracker-Analytics-Platform/
+PROJECT-Expense-Tracker-Analytics-Platform/
 ├── backend/
 │   ├── src/
 │   │   ├── config/          # Database connection (db.js)
