@@ -192,16 +192,18 @@ const Sidebar = ({ user, isCollapsed, setIsCollapsed }) => {
                 : sidebarStyles.footerContainer.expanded,
             )}
           >
-            <Link
+            <a
+              href="https://github.com/anantshukla-1"
+              target="_blank"
+              rel="noopener noreferrer"
               className={cn(
                 sidebarStyles.footerLink.base,
                 isCollapsed && sidebarStyles.footerLink.collapsed,
               )}
-              to="https://www.hexagondigitalservices.com/contact"
             >
-              <HelpCircle size={20} className=" text-gray-500" />
-              {!isCollapsed && <span>Support</span>}
-            </Link>
+              <HelpCircle size={20} className="text-gray-500" />
+              {!isCollapsed && <span>GitHub</span>}
+            </a>
 
             <button
               onClick={handleLogout}
@@ -302,14 +304,16 @@ const Sidebar = ({ user, isCollapsed, setIsCollapsed }) => {
                 </div>
 
                 <div className={sidebarStyles.mobileFooter}>
-                  <Link
+                  <a
+                    href="https://github.com/anantshukla-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     onClick={() => setMobileOpen(false)}
-                    to="https://www.hexagondigitalservices.com/contact"
                     className={sidebarStyles.mobileFooterLink}
                   >
-                    <HelpCircle size={20} className=" text-gray-500" />
-                    <span>Support</span>
-                  </Link>
+                    <HelpCircle size={20} className="text-gray-500" />
+                    <span>GitHub</span>
+                  </a>
                   <button
                     onClick={handleLogout}
                     className={sidebarStyles.mobileLogoutButton}
